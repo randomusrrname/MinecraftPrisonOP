@@ -1,0 +1,180 @@
+# ============================================================
+#                         zMRankup
+#              Powerful • Flexible • Optimized
+# ============================================================
+# A powerful, flexible and optimized rankup system
+# for modern Minecraft servers.
+#
+# • Lightweight Performance
+# • Fully Configurable
+# • Automatic Rankups
+# • Vault Integration
+# • PlaceholderAPI Support
+# • MiniMessage Formatting
+#
+# Compatible with Paper 1.19+
+# ============================================================
+
+# Do not Modify.
+config-version: 3
+
+# ============================================================
+# General Settings
+# ============================================================
+
+settings:
+
+  # Prefix used in plugin messages.
+  prefix: "<b><gradient:#FFD700:#FFAA00>Rangos</gradient></b> <dark_gray>|</dark_gray> "
+
+  # Language file to load.
+  # Available: EN, ES
+  language: ES
+
+  # Enables additional console logging.
+  # Useful for troubleshooting.
+  debug: false
+
+  # Storage provider.
+  # Available: SQLITE
+  storage: SQLITE
+
+  # Aliases to open the Master Prestige Menu (prestiges.yml).
+  prestige-commands: []
+
+  # Use dynamic arrows for paginated menus.
+  # true: Hides previous page arrow on first page, and next page arrow on last page.
+  # false: Always shows pagination arrows (legacy behavior).
+  dynamic-pagination-arrows: true
+
+# ============================================================
+# Auto Rankup
+# ============================================================
+
+auto-rankup:
+  # Automatically attempts to rank players up.
+  enabled: false
+
+  # Check interval in seconds.
+  interval: 2
+
+  # Maximum rankups per cycle.
+  # Set to 0 for unlimited.
+  max-per-check: 0
+
+  # Requires a permission node to use auto-rankup.
+  require-permission: false
+
+# ============================================================
+# Rankup Titles
+# ============================================================
+
+titles:
+  # Display a title when a player ranks up.
+  enabled: true
+
+  rankup-success:
+    # Main title text.
+    title: "<b><gradient:#FFDC12:#EAC800:#FFDC12>Progression</gradient></b>"
+    subtitle: "<green>Has alcanzado {rank}"
+
+    # Animation timings (ticks).
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+
+  prestige-success:
+    title: "<b><gradient:#FF1616:#F86767:#FF1616>Prestige</gradient></b>"
+    subtitle: "<green>You are now {prestige}"
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+
+# ============================================================
+# Sounds
+# ============================================================
+
+sounds:
+  # Enable sound effects.
+  enabled: true
+
+  # Played when a rankup succeeds.
+  rankup-success: ENTITY_PLAYER_LEVELUP
+
+  # Played when a rankup fails.
+  rankup-fail: ENTITY_VILLAGER_NO
+
+  prestige-success: UI_TOAST_CHALLENGE_COMPLETE
+
+  # Menu interaction sounds.
+  menu-open: BLOCK_CHEST_OPEN
+  menu-click: UI_BUTTON_CLICK
+  page-turn: ITEM_BOOK_PAGE_TURN
+
+prestige:
+  # Master switch for the prestige system.
+  # Set to false to disable prestige entirely: /prestiges will not open
+  # the menu and prestige can no longer be performed.
+  enabled: false
+
+  close-menu-on-success: true
+
+# ============================================================
+# Number Formatting
+# ============================================================
+
+number-format:
+  # Compact large numbers.
+  # Example: 1,000 -> 1K
+  short: true
+
+  suffixes:
+    thousand: "K"
+    million: "M"
+    billion: "B"
+    trillion: "T"
+    quadrillion: "Q"
+
+# ============================================================
+# Progress Bar
+# ============================================================
+
+progress-bar:
+  # Total bar length.
+  length: 8
+
+  # Character used for completed progress.
+  filled-char: "■"
+
+  # Character used for remaining progress.
+  empty-char: "□"
+
+  # Progress colors.
+  filled-color: "<green>"
+  empty-color: "<gray>"
+
+# ============================================================
+# Cooldowns
+# ============================================================
+
+cooldowns:
+  # Evita spam de intentos de subir de rango.
+  enabled: true
+
+  # Cooldown duration in seconds.
+  time: 2
+
+# ============================================================
+# Integrations
+# ============================================================
+
+integrations:
+
+  vault:
+    # Required for economy requirements and rewards.
+    enabled: true
+
+  placeholderapi:
+    # Enables PlaceholderAPI support.
+    # No se usa en este servidor.
+    enabled: false

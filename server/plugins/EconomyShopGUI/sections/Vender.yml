@@ -1,0 +1,22 @@
+enable: true
+slot: 20
+title: '&a&lVENDER'
+bedrock-title: 'Vender'
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: GRAY_STAINED_GLASS_PANE
+  name: ' '
+click-mappings:
+  BUY: LEFT
+  SELL: RIGHT
+  SELL_ALL: SHIFT_RIGHT
+item:
+  material: EMERALD
+  name: '&a&lVender minerales'
+  lore:
+    - '&7Vendé los minerales y bloques'
+    - '&7que juntás en las minas.'
+    - ''
+    - '&eClick para abrir'

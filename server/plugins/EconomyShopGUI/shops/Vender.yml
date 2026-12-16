@@ -1,0 +1,125 @@
+pages:
+  page1:
+    gui-rows: 6
+    title: '&a&lVENDER'
+    items:
+      1:
+        material: STONE
+        sell: 3
+      2:
+        material: COBBLESTONE
+        sell: 3
+      3:
+        material: DEEPSLATE
+        sell: 4
+      4:
+        material: COBBLED_DEEPSLATE
+        sell: 4
+      5:
+        material: COAL
+        sell: 25
+      6:
+        material: RAW_COPPER
+        sell: 35
+      7:
+        material: RAW_IRON
+        sell: 70
+      8:
+        material: RAW_GOLD
+        sell: 150
+      9:
+        material: LAPIS_LAZULI
+        sell: 90
+      10:
+        material: REDSTONE
+        sell: 50
+      11:
+        material: QUARTZ
+        sell: 60
+      12:
+        material: DIAMOND
+        sell: 600
+      13:
+        material: EMERALD
+        sell: 900
+      14:
+        material: COPPER_INGOT
+        sell: 45
+      15:
+        material: IRON_INGOT
+        sell: 100
+      16:
+        material: GOLD_INGOT
+        sell: 200
+      17:
+        material: COAL_BLOCK
+        sell: 225
+      18:
+        material: COPPER_BLOCK
+        sell: 400
+      19:
+        material: IRON_BLOCK
+        sell: 900
+      20:
+        material: GOLD_BLOCK
+        sell: 1800
+      21:
+        material: LAPIS_BLOCK
+        sell: 800
+      22:
+        material: REDSTONE_BLOCK
+        sell: 450
+      23:
+        material: DIAMOND_BLOCK
+        sell: 5400
+      24:
+        material: EMERALD_BLOCK
+        sell: 8100
+      25:
+        material: COAL_ORE
+        sell: 30
+      26:
+        material: DEEPSLATE_COAL_ORE
+        sell: 35
+      27:
+        material: COPPER_ORE
+        sell: 40
+      28:
+        material: DEEPSLATE_COPPER_ORE
+        sell: 45
+      29:
+        material: IRON_ORE
+        sell: 80
+      30:
+        material: DEEPSLATE_IRON_ORE
+        sell: 90
+      31:
+        material: GOLD_ORE
+        sell: 170
+      32:
+        material: DEEPSLATE_GOLD_ORE
+        sell: 190
+      33:
+        material: REDSTONE_ORE
+        sell: 60
+      34:
+        material: DEEPSLATE_REDSTONE_ORE
+        sell: 70
+      35:
+        material: LAPIS_ORE
+        sell: 100
+      36:
+        material: DEEPSLATE_LAPIS_ORE
+        sell: 115
+      37:
+        material: DIAMOND_ORE
+        sell: 700
+      38:
+        material: DEEPSLATE_DIAMOND_ORE
+        sell: 800
+      39:
+        material: EMERALD_ORE
+        sell: 1000
+      40:
+        material: DEEPSLATE_EMERALD_ORE
+        sell: 1150

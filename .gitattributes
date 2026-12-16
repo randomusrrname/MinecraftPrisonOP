@@ -1,0 +1,10 @@
+* text=auto
+
+# Los scripts y el workflow corren en Linux: forzar LF.
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.tsv text eol=lf
+*.properties text eol=lf
+*.md text eol=lf
+.gitattributes text eol=lf

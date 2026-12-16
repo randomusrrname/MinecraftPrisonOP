@@ -1,0 +1,29 @@
+# Mundo y datos generados por el servidor
+server/world/
+server/world_nether/
+server/world_the_end/
+server/logs/
+server/crash-reports/
+server/console.log
+server/*.log
+server/input
+
+# Jars descargados por scripts/install-plugins.sh
+server/plugins/*.jar
+
+# Paper descargado
+server/paper.jar
+server/libraries/
+server/versions/
+server/cache/
+server/eula.txt
+
+# Backups locales
+world-*.tar.gz
+world-*.tar.gz.gpg
+world.parts
+restore/
+
+# Sistema
+.DS_Store
+Thumbs.db

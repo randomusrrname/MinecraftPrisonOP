@@ -1,0 +1,44 @@
+display-name: "<#FFD700><b>Mina I</b>"
+
+contents:
+  stone: 54
+  cobblestone: 12
+  deepslate: 6
+  coal_ore: 6
+  copper_ore: 2
+  iron_ore: 11
+  gold_ore: 7
+  redstone_ore: 4
+
+selection:
+  1: "world;-52;64;-4;0;0"
+  2: "world;-44;68;4;0;0"
+
+teleport-location: "world;-47.5;69.0;0.5;0.0;0.0"
+teleport-on-reset: 1
+
+actionbar:
+  enabled: true
+  range: 20
+
+broadcast-reset: 20
+
+reset:
+  ticks: 3600
+  percent: 20
+
+random-rewards:
+  - chance: 0.006
+    prevent-drops: false
+    commands:
+      - "eco give <player> 340"
+  - chance: 0.002
+    prevent-drops: false
+    commands:
+      - "points give <player> 4"
+  - chance: 0.0005
+    prevent-drops: false
+    commands:
+      - "points give <player> 16"
+
+reset-commands: []

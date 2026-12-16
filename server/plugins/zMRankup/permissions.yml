@@ -1,0 +1,107 @@
+# Permisos internos de zMRankup. Cada grupo hereda del anterior.
+groups:
+  a:
+    permissions:
+      - essentials.warp
+      - essentials.warp.list
+      - essentials.warps.a
+  b:
+    parent: a
+    permissions:
+      - essentials.warps.b
+  c:
+    parent: b
+    permissions:
+      - essentials.warps.c
+  d:
+    parent: c
+    permissions:
+      - essentials.warps.d
+  e:
+    parent: d
+    permissions:
+      - essentials.warps.e
+  f:
+    parent: e
+    permissions:
+      - essentials.warps.f
+  g:
+    parent: f
+    permissions:
+      - essentials.warps.g
+  h:
+    parent: g
+    permissions:
+      - essentials.warps.h
+  i:
+    parent: h
+    permissions:
+      - essentials.warps.i
+  j:
+    parent: i
+    permissions:
+      - essentials.warps.j
+  k:
+    parent: j
+    permissions:
+      - essentials.warps.k
+  l:
+    parent: k
+    permissions:
+      - essentials.warps.l
+  m:
+    parent: l
+    permissions:
+      - essentials.warps.m
+  n:
+    parent: m
+    permissions:
+      - essentials.warps.n
+  o:
+    parent: n
+    permissions:
+      - essentials.warps.o
+  p:
+    parent: o
+    permissions:
+      - essentials.warps.p
+  q:
+    parent: p
+    permissions:
+      - essentials.warps.q
+  r:
+    parent: q
+    permissions:
+      - essentials.warps.r
+  s:
+    parent: r
+    permissions:
+      - essentials.warps.s
+  t:
+    parent: s
+    permissions:
+      - essentials.warps.t
+  u:
+    parent: t
+    permissions:
+      - essentials.warps.u
+  v:
+    parent: u
+    permissions:
+      - essentials.warps.v
+  w:
+    parent: v
+    permissions:
+      - essentials.warps.w
+  x:
+    parent: w
+    permissions:
+      - essentials.warps.x
+  y:
+    parent: x
+    permissions:
+      - essentials.warps.y
+  z:
+    parent: y
+    permissions:
+      - essentials.warps.z

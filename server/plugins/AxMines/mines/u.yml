@@ -1,0 +1,51 @@
+display-name: "<#FFD700><b>Mina U</b>"
+
+contents:
+  stone: 30
+  deepslate: 30
+  cobbled_deepslate: 11
+  iron_ore: 2
+  deepslate_iron_ore: 1
+  gold_ore: 6
+  deepslate_gold_ore: 3
+  redstone_ore: 7
+  deepslate_redstone_ore: 3
+  lapis_ore: 8
+  deepslate_lapis_ore: 4
+  diamond_ore: 9
+  deepslate_diamond_ore: 4
+  emerald_ore: 8
+  deepslate_emerald_ore: 4
+
+selection:
+  1: "world;-52;64;-52;0;0"
+  2: "world;-44;68;-44;0;0"
+
+teleport-location: "world;-47.5;69.0;-47.5;0.0;0.0"
+teleport-on-reset: 1
+
+actionbar:
+  enabled: true
+  range: 20
+
+broadcast-reset: 20
+
+reset:
+  ticks: 2400
+  percent: 20
+
+random-rewards:
+  - chance: 0.006
+    prevent-drops: false
+    commands:
+      - "eco give <player> 700"
+  - chance: 0.002
+    prevent-drops: false
+    commands:
+      - "points give <player> 7"
+  - chance: 0.0005
+    prevent-drops: false
+    commands:
+      - "points give <player> 28"
+
+reset-commands: []

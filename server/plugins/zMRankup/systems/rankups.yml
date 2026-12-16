@@ -1,0 +1,672 @@
+menu_title: '&8&nRangos ({page}/{max_page})&r'
+open_command:
+  - rankups
+  - rankup
+  - rangos
+  - subir
+register_command: true
+size: 54
+default_rank: "&cSin rango"
+
+templates:
+  color-system: "&#FFAA00"
+  locked:
+    material: RED_STAINED_GLASS_PANE
+    glow: false
+    display_name: "&fRango &8→ {rank_display}"
+    lore:
+      - ""
+      - "&#FFAA00✉ Información"
+      - " &8| &fSubí de rango para desbloquear"
+      - " &8| &fla siguiente mina y recompensas."
+      - ""
+      - "&#FFAA00⭐ Recompensas:"
+      - "{rewards}"
+      - ""
+      - "&#FFAA00✎ Requisitos:"
+      - "{requirements}"
+      - ""
+      - "&#FFAA00⌚ Progreso: &7&o({progress}%)"
+      - "{progress_bar}"
+      - ""
+      - "&#F86767■ Necesitás el rango anterior"
+  current:
+    material: LIME_STAINED_GLASS_PANE
+    glow: true
+    display_name: "&fRango &8→ {rank_display}"
+    lore:
+      - ""
+      - "&#FFAA00✉ Información"
+      - " &8| &fYa tenés este rango."
+      - ""
+      - "&#FFAA00⭐ Recompensas:"
+      - "{rewards}"
+      - ""
+      - "&#FFAA00✎ Requisitos:"
+      - "{requirements}"
+      - ""
+      - "&#FFAA00⌚ Progreso: &7&o({progress}%)"
+      - "{progress_bar}"
+      - ""
+      - "&#90FF4D■ Rango actual"
+  available:
+    material: YELLOW_STAINED_GLASS_PANE
+    glow: true
+    display_name: "&fRango &8→ {rank_display}"
+    lore:
+      - ""
+      - "&#FFAA00✉ Información"
+      - " &8| &fHacé clic para subir de rango."
+      - ""
+      - "&#FFAA00⭐ Recompensas:"
+      - "{rewards}"
+      - ""
+      - "&#FFAA00✎ Requisitos:"
+      - "{requirements}"
+      - ""
+      - "&#FFAA00⌚ Progreso: &7&o({progress}%)"
+      - "{progress_bar}"
+      - ""
+      - "&#FFF92C■ Click para reclamar"
+
+items:
+  DECORATION:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: " "
+    slots:
+      - 0-8
+      - "9"
+      - "17"
+      - "18"
+      - "26"
+      - "27"
+      - "35"
+      - "36"
+      - 44-53
+  navigation:
+    previous-page:
+      enabled: true
+      slot: 45
+      material: ARROW
+      display_name: "&fNavegación &8→ &#FFAA00&lATRÁS"
+      lore:
+        - ""
+        - " &8| &fVolver a la página anterior."
+    next-page:
+      enabled: true
+      slot: 53
+      material: ARROW
+      display_name: "&fNavegación &8→ &#FFAA00&lSIGUIENTE"
+      lore:
+        - ""
+        - " &8| &fIr a la página siguiente."
+    close:
+      enabled: true
+      slot: 49
+      material: BARRIER
+      display_name: "&fCerrar &8→ &#FFAA00&lCERRAR"
+      lore:
+        - ""
+        - " &8| &fCerrar este menú."
+      actions:
+        - "[sound] UI_BUTTON_CLICK"
+    info:
+      enabled: true
+      slot: 4
+      material: NETHER_STAR
+      display_name: "&fServidor &8→ &#FFAA00&lRANGOS"
+      lore:
+        - ""
+        - " &8| &fMiná, vendé y subí de rango."
+        - " &8| &fCada rango desbloquea una mina nueva."
+        - " &8| &fAtajo: &e/rankups auto"
+        - ""
+
+# Los rangos se ordenan por su posición en el archivo.
+ranks:
+  A:
+    material: DEFAULT
+    display_rank: "&#FFD700&lA"
+    permission-group: a
+    page: 1
+    slot: 10
+    amount: 1
+    list-position: 1
+    rewards:
+      displays:
+        - "&#4FF808• &fPico de piedra, pan y antorchas"
+        - "&#4FF808• &fMina &aA &fdesbloqueada (&a/warp a&f)"
+        - "&#4FF808• &f$1.000 de bono"
+        - "&#4FF808• &f50 tokens"
+      commands:
+        - "give {player} stone_pickaxe 1"
+        - "give {player} bread 16"
+        - "give {player} torch 16"
+        - "eco give {player} 1000"
+        - "points give {player} 50"
+
+  B:
+    material: DEFAULT
+    display_rank: "&#FFD700&lB"
+    permission-group: b
+    page: 1
+    slot: 11
+    amount: 1
+    list-position: 2
+    requirements:
+      money:
+        type: vault_balance
+        amount: 2500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aB &fdesbloqueada (&a/warp b&f)"
+        - "&#4FF808• &f$500 de bono"
+        - "&#4FF808• &f35 tokens"
+      commands:
+        - "eco give {player} 500"
+        - "points give {player} 35"
+
+  C:
+    material: DEFAULT
+    display_rank: "&#FFD700&lC"
+    permission-group: c
+    page: 1
+    slot: 12
+    amount: 1
+    list-position: 3
+    requirements:
+      money:
+        type: vault_balance
+        amount: 3000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aC &fdesbloqueada (&a/warp c&f)"
+        - "&#4FF808• &f$500 de bono"
+        - "&#4FF808• &f45 tokens"
+      commands:
+        - "eco give {player} 500"
+        - "points give {player} 45"
+
+  D:
+    material: DEFAULT
+    display_rank: "&#FFD700&lD"
+    permission-group: d
+    page: 1
+    slot: 13
+    amount: 1
+    list-position: 4
+    requirements:
+      money:
+        type: vault_balance
+        amount: 3500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aD &fdesbloqueada (&a/warp d&f)"
+        - "&#4FF808• &f$500 de bono"
+        - "&#4FF808• &f55 tokens"
+      commands:
+        - "eco give {player} 500"
+        - "points give {player} 55"
+
+  E:
+    material: DEFAULT
+    display_rank: "&#FFD700&lE"
+    permission-group: e
+    page: 1
+    slot: 14
+    amount: 1
+    list-position: 5
+    requirements:
+      money:
+        type: vault_balance
+        amount: 4000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aE &fdesbloqueada (&a/warp e&f)"
+        - "&#4FF808• &f$500 de bono"
+        - "&#4FF808• &f65 tokens"
+      commands:
+        - "eco give {player} 500"
+        - "points give {player} 65"
+
+  F:
+    material: DEFAULT
+    display_rank: "&#FFD700&lF"
+    permission-group: f
+    page: 1
+    slot: 15
+    amount: 1
+    list-position: 6
+    requirements:
+      money:
+        type: vault_balance
+        amount: 4500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aF &fdesbloqueada (&a/warp f&f)"
+        - "&#4FF808• &f$500 de bono"
+        - "&#4FF808• &f75 tokens"
+      commands:
+        - "eco give {player} 500"
+        - "points give {player} 75"
+
+  G:
+    material: DEFAULT
+    display_rank: "&#FFD700&lG"
+    permission-group: g
+    page: 1
+    slot: 16
+    amount: 1
+    list-position: 7
+    requirements:
+      money:
+        type: vault_balance
+        amount: 5500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aG &fdesbloqueada (&a/warp g&f)"
+        - "&#4FF808• &f$600 de bono"
+        - "&#4FF808• &f85 tokens"
+      commands:
+        - "eco give {player} 600"
+        - "points give {player} 85"
+
+  H:
+    material: DEFAULT
+    display_rank: "&#FFD700&lH"
+    permission-group: h
+    page: 1
+    slot: 19
+    amount: 1
+    list-position: 8
+    requirements:
+      money:
+        type: vault_balance
+        amount: 6000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aH &fdesbloqueada (&a/warp h&f)"
+        - "&#4FF808• &f$600 de bono"
+        - "&#4FF808• &f95 tokens"
+      commands:
+        - "eco give {player} 600"
+        - "points give {player} 95"
+
+  I:
+    material: DEFAULT
+    display_rank: "&#FFD700&lI"
+    permission-group: i
+    page: 1
+    slot: 20
+    amount: 1
+    list-position: 9
+    requirements:
+      money:
+        type: vault_balance
+        amount: 6500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aI &fdesbloqueada (&a/warp i&f)"
+        - "&#4FF808• &f$600 de bono"
+        - "&#4FF808• &f105 tokens"
+      commands:
+        - "eco give {player} 600"
+        - "points give {player} 105"
+
+  J:
+    material: DEFAULT
+    display_rank: "&#FFD700&lJ"
+    permission-group: j
+    page: 1
+    slot: 21
+    amount: 1
+    list-position: 10
+    requirements:
+      money:
+        type: vault_balance
+        amount: 7500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aJ &fdesbloqueada (&a/warp j&f)"
+        - "&#4FF808• &f$800 de bono"
+        - "&#4FF808• &f115 tokens"
+      commands:
+        - "eco give {player} 800"
+        - "points give {player} 115"
+
+  K:
+    material: DEFAULT
+    display_rank: "&#FFD700&lK"
+    permission-group: k
+    page: 1
+    slot: 22
+    amount: 1
+    list-position: 11
+    requirements:
+      money:
+        type: vault_balance
+        amount: 8500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aK &fdesbloqueada (&a/warp k&f)"
+        - "&#4FF808• &f$800 de bono"
+        - "&#4FF808• &f125 tokens"
+      commands:
+        - "eco give {player} 800"
+        - "points give {player} 125"
+
+  L:
+    material: DEFAULT
+    display_rank: "&#FFD700&lL"
+    permission-group: l
+    page: 1
+    slot: 23
+    amount: 1
+    list-position: 12
+    requirements:
+      money:
+        type: vault_balance
+        amount: 11500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aL &fdesbloqueada (&a/warp l&f)"
+        - "&#4FF808• &f$1.200 de bono"
+        - "&#4FF808• &f135 tokens"
+      commands:
+        - "eco give {player} 1200"
+        - "points give {player} 135"
+
+  M:
+    material: DEFAULT
+    display_rank: "&#FFD700&lM"
+    permission-group: m
+    page: 1
+    slot: 24
+    amount: 1
+    list-position: 13
+    requirements:
+      money:
+        type: vault_balance
+        amount: 17000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aM &fdesbloqueada (&a/warp m&f)"
+        - "&#4FF808• &f$1.700 de bono"
+        - "&#4FF808• &f145 tokens"
+      commands:
+        - "eco give {player} 1700"
+        - "points give {player} 145"
+
+  N:
+    material: DEFAULT
+    display_rank: "&#FFD700&lN"
+    permission-group: n
+    page: 1
+    slot: 25
+    amount: 1
+    list-position: 14
+    requirements:
+      money:
+        type: vault_balance
+        amount: 20000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aN &fdesbloqueada (&a/warp n&f)"
+        - "&#4FF808• &f$2.000 de bono"
+        - "&#4FF808• &f155 tokens"
+      commands:
+        - "eco give {player} 2000"
+        - "points give {player} 155"
+
+  O:
+    material: DEFAULT
+    display_rank: "&#FFD700&lO"
+    permission-group: o
+    page: 1
+    slot: 28
+    amount: 1
+    list-position: 15
+    requirements:
+      money:
+        type: vault_balance
+        amount: 21500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aO &fdesbloqueada (&a/warp o&f)"
+        - "&#4FF808• &f$2.200 de bono"
+        - "&#4FF808• &f165 tokens"
+      commands:
+        - "eco give {player} 2200"
+        - "points give {player} 165"
+
+  P:
+    material: DEFAULT
+    display_rank: "&#FFD700&lP"
+    permission-group: p
+    page: 1
+    slot: 29
+    amount: 1
+    list-position: 16
+    requirements:
+      money:
+        type: vault_balance
+        amount: 24000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aP &fdesbloqueada (&a/warp p&f)"
+        - "&#4FF808• &f$2.400 de bono"
+        - "&#4FF808• &f175 tokens"
+      commands:
+        - "eco give {player} 2400"
+        - "points give {player} 175"
+
+  Q:
+    material: DEFAULT
+    display_rank: "&#FFD700&lQ"
+    permission-group: q
+    page: 1
+    slot: 30
+    amount: 1
+    list-position: 17
+    requirements:
+      money:
+        type: vault_balance
+        amount: 32500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aQ &fdesbloqueada (&a/warp q&f)"
+        - "&#4FF808• &f$3.200 de bono"
+        - "&#4FF808• &f185 tokens"
+      commands:
+        - "eco give {player} 3200"
+        - "points give {player} 185"
+
+  R:
+    material: DEFAULT
+    display_rank: "&#FFD700&lR"
+    permission-group: r
+    page: 1
+    slot: 31
+    amount: 1
+    list-position: 18
+    requirements:
+      money:
+        type: vault_balance
+        amount: 38500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aR &fdesbloqueada (&a/warp r&f)"
+        - "&#4FF808• &f$3.800 de bono"
+        - "&#4FF808• &f195 tokens"
+      commands:
+        - "eco give {player} 3800"
+        - "points give {player} 195"
+
+  S:
+    material: DEFAULT
+    display_rank: "&#FFD700&lS"
+    permission-group: s
+    page: 1
+    slot: 32
+    amount: 1
+    list-position: 19
+    requirements:
+      money:
+        type: vault_balance
+        amount: 41500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aS &fdesbloqueada (&a/warp s&f)"
+        - "&#4FF808• &f$4.200 de bono"
+        - "&#4FF808• &f205 tokens"
+      commands:
+        - "eco give {player} 4200"
+        - "points give {player} 205"
+
+  T:
+    material: DEFAULT
+    display_rank: "&#FFD700&lT"
+    permission-group: t
+    page: 1
+    slot: 33
+    amount: 1
+    list-position: 20
+    requirements:
+      money:
+        type: vault_balance
+        amount: 45000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aT &fdesbloqueada (&a/warp t&f)"
+        - "&#4FF808• &f$4.500 de bono"
+        - "&#4FF808• &f215 tokens"
+      commands:
+        - "eco give {player} 4500"
+        - "points give {player} 215"
+
+  U:
+    material: DEFAULT
+    display_rank: "&#FFD700&lU"
+    permission-group: u
+    page: 1
+    slot: 34
+    amount: 1
+    list-position: 21
+    requirements:
+      money:
+        type: vault_balance
+        amount: 47000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aU &fdesbloqueada (&a/warp u&f)"
+        - "&#4FF808• &f$4.700 de bono"
+        - "&#4FF808• &f225 tokens"
+      commands:
+        - "eco give {player} 4700"
+        - "points give {player} 225"
+
+  V:
+    material: DEFAULT
+    display_rank: "&#FFD700&lV"
+    permission-group: v
+    page: 1
+    slot: 37
+    amount: 1
+    list-position: 22
+    requirements:
+      money:
+        type: vault_balance
+        amount: 51500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aV &fdesbloqueada (&a/warp v&f)"
+        - "&#4FF808• &f$5.200 de bono"
+        - "&#4FF808• &f235 tokens"
+      commands:
+        - "eco give {player} 5200"
+        - "points give {player} 235"
+
+  W:
+    material: DEFAULT
+    display_rank: "&#FFD700&lW"
+    permission-group: w
+    page: 1
+    slot: 38
+    amount: 1
+    list-position: 23
+    requirements:
+      money:
+        type: vault_balance
+        amount: 53000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aW &fdesbloqueada (&a/warp w&f)"
+        - "&#4FF808• &f$5.300 de bono"
+        - "&#4FF808• &f245 tokens"
+      commands:
+        - "eco give {player} 5300"
+        - "points give {player} 245"
+
+  X:
+    material: DEFAULT
+    display_rank: "&#FFD700&lX"
+    permission-group: x
+    page: 1
+    slot: 39
+    amount: 1
+    list-position: 24
+    requirements:
+      money:
+        type: vault_balance
+        amount: 55000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aX &fdesbloqueada (&a/warp x&f)"
+        - "&#4FF808• &f$5.500 de bono"
+        - "&#4FF808• &f255 tokens"
+      commands:
+        - "eco give {player} 5500"
+        - "points give {player} 255"
+
+  Y:
+    material: DEFAULT
+    display_rank: "&#FFD700&lY"
+    permission-group: y
+    page: 1
+    slot: 40
+    amount: 1
+    list-position: 25
+    requirements:
+      money:
+        type: vault_balance
+        amount: 55500
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aY &fdesbloqueada (&a/warp y&f)"
+        - "&#4FF808• &f$5.600 de bono"
+        - "&#4FF808• &f265 tokens"
+      commands:
+        - "eco give {player} 5600"
+        - "points give {player} 265"
+
+  Z:
+    material: DEFAULT
+    display_rank: "&#FFD700&lZ"
+    permission-group: z
+    page: 1
+    slot: 41
+    amount: 1
+    list-position: 26
+    requirements:
+      money:
+        type: vault_balance
+        amount: 56000
+    rewards:
+      displays:
+        - "&#4FF808• &fMina &aZ &fdesbloqueada (&a/warp z&f)"
+        - "&#4FF808• &f$5.600 de bono"
+        - "&#4FF808• &f275 tokens"
+      commands:
+        - "eco give {player} 5600"
+        - "points give {player} 275"

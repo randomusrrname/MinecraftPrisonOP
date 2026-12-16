@@ -1,0 +1,37 @@
+# Plugins del servidor OP Prison.
+# Formato: nombre|versión|archivo|URL
+# El instalador descarga cada jar a server/plugins/.
+# Para actualizar un plugin: cambiá versión, archivo y URL (y probá el run).
+# Los comentarios y las líneas vacías se ignoran.
+
+EssentialsX|2.22.0|EssentialsX-2.22.0.jar|https://cdn.modrinth.com/data/hXiIvTyT/versions/nY6VN1XH/EssentialsX-2.22.0.jar
+EssentialsXSpawn|2.22.0|EssentialsXSpawn-2.22.0.jar|https://github.com/EssentialsX/Essentials/releases/download/2.22.0/EssentialsXSpawn-2.22.0.jar
+AuthMe|5.7.0|AuthMe-5.7.0.jar|https://github.com/AuthMe/AuthMeReloaded/releases/download/5.7.0/AuthMe-5.7.0.jar
+LuckPerms|5.5.71|LuckPerms-Bukkit-5.5.71.jar|https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar
+# Simple Voice Chat: el plugin tiene que coincidir con el mod del cliente.
+# Servidor 1.20.6 -> plugin 2.5.x + mod 2.5.22 (los mods 2.6.x no conectan).
+Simple Voice Chat|2.5.36|voicechat-bukkit-2.5.36.jar|https://cdn.modrinth.com/data/9eGKb6K1/versions/tfqjss5m/voicechat-bukkit-2.5.36.jar
+GSit|3.9.0|GSit-3.9.0.jar|https://cdn.modrinth.com/data/GOHbQGyX/versions/qANr4L2u/GSit-3.9.0.jar
+SkinsRestorer|15.12.7|SkinsRestorer-15.12.7.jar|https://cdn.modrinth.com/data/TsLS8Py5/versions/kDI5xf0m/SkinsRestorer.jar
+Chunky|1.4.40|Chunky-Bukkit-1.4.40.jar|https://cdn.modrinth.com/data/fALzjamp/versions/P3y2MXnd/Chunky-Bukkit-1.4.40.jar
+GrimAC|2.3.75|grimac-bukkit-2.3.75.jar|https://cdn.modrinth.com/data/LJNGWSvH/versions/h10HtvCX/grimac-bukkit-2.3.75-23fdef7.jar
+Geyser-Spigot|2.12.2|Geyser-Spigot.jar|https://download.geysermc.org/v2/projects/geyser/versions/2.12.2/builds/1338/downloads/spigot
+Floodgate|2.2.5|floodgate-spigot.jar|https://download.geysermc.org/v2/projects/floodgate/versions/2.2.5/builds/141/downloads/spigot
+CoreProtect CE|25.0|CoreProtect-CE-25.0.jar|https://cdn.modrinth.com/data/Lu3KuzdV/versions/PTDli43x/CoreProtect-CE-25.0.jar
+ViaVersion|5.13.0|ViaVersion-5.13.0.jar|https://github.com/ViaVersion/ViaVersion/releases/download/5.13.0/ViaVersion-5.13.0.jar
+ViaBackwards|5.13.0|ViaBackwards-5.13.0.jar|https://github.com/ViaVersion/ViaBackwards/releases/download/5.13.0/ViaBackwards-5.13.0.jar
+ViaRewind|4.2.1|ViaRewind-4.2.1.jar|https://github.com/ViaVersion/ViaRewind/releases/download/4.2.1/ViaRewind-4.2.1.jar
+
+# --- OP Prison ---
+# VaultUnlocked: puente de economía (Vault) entre EssentialsX y los plugins de rangos/tiendas.
+VaultUnlocked|2.21.0|VaultUnlocked-2.21.0.jar|https://cdn.modrinth.com/data/ayRaM8J7/versions/m3BBeOb5/VaultUnlocked-2.21.0.jar
+# AxMines: minas A-Z con reinicio automático, barra de acción y recompensas aleatorias.
+AxMines|1.10.0|AxMines-1.10.0-all.jar|https://cdn.modrinth.com/data/EYHlDySc/versions/7C5pUBLR/AxMines-1.10.0-all.jar
+# zMRankup: rangos A-Z con costo en dinero, recompensas y grupos internos de permisos.
+zMRankup|1.6.1|zMRankup-1.6.1.jar|https://cdn.modrinth.com/data/4E7lMSi6/versions/vgEYjEAl/zMRankup-1.6.1.jar
+# EconomyShopGUI: tienda de venta (/shop), venta rápida (/sellall) y compra de picos/objetos.
+EconomyShopGUI|7.4.0|EconomyShopGUI-7.4.0.jar|https://cdn.modrinth.com/data/khsXZqla/versions/hgq1ZuDM/EconomyShopGUI-7.4.0.jar
+# PlayerPoints: tokens como moneda secundaria (recompensas de minas y rangos).
+PlayerPoints|3.3.5|PlayerPoints-3.3.5.jar|https://cdn.modrinth.com/data/bPX4jcVd/versions/Jgohk2ua/PlayerPoints-3.3.5.jar
+# CrazyEnchantments: encantamientos personalizados de minería (AutoSmelt, Telepathy, VeinMiner, etc.).
+CrazyEnchantments|2.3.1|CrazyEnchantments-2.3.1.jar|https://cdn.modrinth.com/data/krxPuhWb/versions/DWzLu15f/CrazyEnchantments-2.3.1.jar

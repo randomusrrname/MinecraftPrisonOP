@@ -1,0 +1,22 @@
+enable: true
+slot: 24
+title: '&6&lCOMPRAR'
+bedrock-title: 'Comprar'
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: GRAY_STAINED_GLASS_PANE
+  name: ' '
+click-mappings:
+  BUY: LEFT
+  SELL: RIGHT
+  SELL_ALL: SHIFT_RIGHT
+item:
+  material: GOLD_INGOT
+  name: '&6&lComprar'
+  lore:
+    - '&7Picos, comida y objetos'
+    - '&7útiles para la mina.'
+    - ''
+    - '&eClick para abrir'
